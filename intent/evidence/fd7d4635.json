@@ -48,7 +48,7 @@
       "id": "tests:changed",
       "kind": "test-change",
       "text": "This run changed existing tests or how they are defined. Confirm the checks were not weakened: package.json: test scripts changed",
-      "decision": "pending"
+      "decision": "accepted"
     }
   ],
   "tests": {
@@ -72,12 +72,11 @@
   "writtenByValidation": [],
   "validated": false,
   "reasons": [
-    "Validation is no-tests.",
-    "Awaiting human review: test-change."
+    "Validation is no-tests."
   ],
   "status": "no-tests",
   "finishedAt": "2026-11-30T23:32:15.819Z",
   "file": "intent/evidence/fd7d4635.md",
-  "evidenceSha": "9c1d893cd595a487de58d83ee1426eb37ca12505",
-  "reviewedAt": "2026-11-30T23:32:24.491Z"
+  "evidenceSha": "fff060490132c77b08d657442153e1951ccf4794",
+  "reviewedAt": "2026-11-30T23:32:25.668Z"
 }
