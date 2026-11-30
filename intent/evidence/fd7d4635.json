@@ -42,7 +42,7 @@
       "id": "visual:undeclared",
       "kind": "visual",
       "text": "Success / Evidence describes a visual result, but no artifact path was declared, so nothing could be checked. Confirm it by hand, or Re-validate after declaring the artifact.",
-      "decision": "pending"
+      "decision": "accepted"
     },
     {
       "id": "tests:changed",
@@ -73,10 +73,11 @@
   "validated": false,
   "reasons": [
     "Validation is no-tests.",
-    "Awaiting human review: visual.",
     "Awaiting human review: test-change."
   ],
   "status": "no-tests",
   "finishedAt": "2026-11-30T23:32:15.819Z",
-  "file": "intent/evidence/fd7d4635.md"
+  "file": "intent/evidence/fd7d4635.md",
+  "evidenceSha": "9c1d893cd595a487de58d83ee1426eb37ca12505",
+  "reviewedAt": "2026-11-30T23:32:24.491Z"
 }
