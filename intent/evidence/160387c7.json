@@ -1,0 +1,72 @@
+{
+  "runId": "160387c7",
+  "branch": "intent/transform-the-existing-hello-world-spinn-160387c7",
+  "baseBranch": "intent/a-react-app-that-opens-to-a-full-screen--fd7d4635",
+  "baseSha": "a97b33fce795da75e5e7d8c561ad96e4066ac41a",
+  "intentSha": "96616b0bf222be7535a38f2f30ff892f8f330f2e",
+  "changesSha": null,
+  "files": [],
+  "agent": {
+    "status": "completed",
+    "runner": "sdk",
+    "costUsd": 0.41337229999999997
+  },
+  "validation": {
+    "status": "passed",
+    "testedCommit": "96616b0bf222be7535a38f2f30ff892f8f330f2e",
+    "discovered": [
+      {
+        "id": "npm:test:root",
+        "cwd": ".",
+        "command": "npm test",
+        "source": "package.json",
+        "trusted": true
+      }
+    ],
+    "proposed": [],
+    "suites": [
+      {
+        "id": "npm:test:root",
+        "cwd": ".",
+        "command": "npm test",
+        "source": "package.json",
+        "exitCode": 0,
+        "signal": null,
+        "durationMs": 1115,
+        "output": "\n> intent-workbench-starter@0.1.0 test\n> vitest run\n\n\n\u001b[1m\u001b[7m\u001b[36m RUN \u001b[39m\u001b[27m\u001b[22m \u001b[36mv2.1.8 \u001b[39m\u001b[90m/Users/markkendall/hellointent/intent-workbench-starter\u001b[39m\n\n \u001b[32m✓\u001b[39m src/App.test.jsx \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 51\u001b[2mms\u001b[22m\u001b[39m\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m1 passed\u001b[39m\u001b[22m\u001b[90m (1)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m5 passed\u001b[39m\u001b[22m\u001b[90m (5)\u001b[39m\n\u001b[2m   Start at \u001b[22m 07:12:57\n\u001b[2m   Duration \u001b[22m 722ms\u001b[2m (transform 51ms, setup 117ms, collect 45ms, tests 51ms, environment 271ms, prepare 48ms)\u001b[22m\n\n",
+        "status": "passed"
+      }
+    ]
+  },
+  "artifacts": [],
+  "review": [
+    {
+      "id": "visual:undeclared",
+      "kind": "visual",
+      "text": "Success / Evidence describes a visual result, but no artifact path was declared, so nothing could be checked. Confirm it by hand, or Re-validate after declaring the artifact.",
+      "decision": "accepted"
+    }
+  ],
+  "tests": {
+    "definitionChanged": false,
+    "definitionChanges": [],
+    "added": [],
+    "modified": [],
+    "deleted": []
+  },
+  "testDefinitionChanged": false,
+  "hooks": {
+    "repoPreImplement": {
+      "status": "passed",
+      "reason": "pre-implement: intent/current-feature.md is sufficient to start."
+    }
+  },
+  "writtenByValidation": [],
+  "validated": true,
+  "reasons": [],
+  "status": "passed",
+  "finishedAt": "2026-12-01T13:12:58.047Z",
+  "file": "intent/evidence/160387c7.md",
+  "evidenceSha": "1892ed468c3d4d36c0006b9a8a6cb6c4ed36c05f",
+  "reviewedAt": "2026-12-01T13:13:23.863Z"
+}

@@ -1,0 +1,72 @@
+{
+  "runId": "a95e14c1",
+  "branch": "intent/turn-the-existing-hello-world-spinning-g-a95e14c1",
+  "baseBranch": "ide-principles",
+  "baseSha": "a8511dad4de3ba99ea9c52f9e2e9ffaef534e27e",
+  "intentSha": "ca36babb1d631f8962e0583e466085d2915f0b7a",
+  "changesSha": "6411d21d561f39bdc57cd5a032553e8a5ec8e8a0",
+  "files": [
+    "src/App.css",
+    "src/App.jsx",
+    "src/Globe.jsx",
+    "src/PrincipleSky.jsx",
+    "src/PrincipleSky.test.jsx",
+    "src/principles.js"
+  ],
+  "agent": {
+    "status": "completed",
+    "runner": "sdk",
+    "costUsd": 0.4880852999999999
+  },
+  "validation": {
+    "status": "passed",
+    "testedCommit": "6411d21d561f39bdc57cd5a032553e8a5ec8e8a0",
+    "discovered": [
+      {
+        "id": "npm:test:root",
+        "cwd": ".",
+        "command": "npm test",
+        "source": "package.json",
+        "trusted": true
+      }
+    ],
+    "proposed": [],
+    "suites": [
+      {
+        "id": "npm:test:root",
+        "cwd": ".",
+        "command": "npm test",
+        "source": "package.json",
+        "exitCode": 0,
+        "signal": null,
+        "durationMs": 1015,
+        "output": "\n> intent-workbench-starter@0.1.0 test\n> vitest run\n\n\n\u001b[1m\u001b[7m\u001b[36m RUN \u001b[39m\u001b[27m\u001b[22m \u001b[36mv2.1.8 \u001b[39m\u001b[90m/Users/markkendall/hellointent/intent-workbench-starter\u001b[39m\n\n \u001b[32m✓\u001b[39m src/App.test.jsx \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 49\u001b[2mms\u001b[22m\u001b[39m\n \u001b[32m✓\u001b[39m src/PrincipleSky.test.jsx \u001b[2m(\u001b[22m\u001b[2m7 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 156\u001b[2mms\u001b[22m\u001b[39m\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m2 passed\u001b[39m\u001b[22m\u001b[90m (2)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m12 passed\u001b[39m\u001b[22m\u001b[90m (12)\u001b[39m\n\u001b[2m   Start at \u001b[22m 07:31:25\n\u001b[2m   Duration \u001b[22m 734ms\u001b[2m (transform 46ms, setup 197ms, collect 64ms, tests 204ms, environment 530ms, prepare 75ms)\u001b[22m\n\n",
+        "status": "passed"
+      }
+    ]
+  },
+  "artifacts": [],
+  "review": [],
+  "tests": {
+    "definitionChanged": false,
+    "definitionChanges": [],
+    "added": [
+      "src/PrincipleSky.test.jsx"
+    ],
+    "modified": [],
+    "deleted": []
+  },
+  "testDefinitionChanged": false,
+  "hooks": {
+    "repoPreImplement": {
+      "status": "passed",
+      "reason": "pre-implement: intent/current-feature.md is sufficient to start."
+    }
+  },
+  "writtenByValidation": [],
+  "validated": true,
+  "reasons": [],
+  "status": "passed",
+  "finishedAt": "2026-12-01T13:31:26.278Z",
+  "file": "intent/evidence/a95e14c1.md"
+}
