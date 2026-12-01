@@ -5,6 +5,8 @@ const R = 100;
 export const MERIDIAN_COUNT = 12;
 export const SPIN_SECONDS = 24;
 const LATITUDES = [-60, -30, 0, 30, 60];
+export const TITLE = 'Intent-Driven Engineering';
+const TITLE_R = 106;
 
 const rad = (deg) => (deg * Math.PI) / 180;
 
@@ -28,7 +30,7 @@ export default function Globe() {
       className="globe"
       viewBox="-115 -115 230 230"
       role="img"
-      aria-label="Spinning globe"
+      aria-label="Spinning globe: Intent-Driven Engineering"
       data-testid="globe"
     >
       <defs>
@@ -67,6 +69,13 @@ export default function Globe() {
         </g>
         <circle r={R} className="outline" />
       </g>
+      {/* The name arcs over the top of the globe, upright while it spins. */}
+      <path id="globe-title-arc" d={`M ${-TITLE_R} 0 A ${TITLE_R} ${TITLE_R} 0 0 1 ${TITLE_R} 0`} fill="none" />
+      <text className="globe-title">
+        <textPath href="#globe-title-arc" startOffset="50%" textAnchor="middle">
+          {TITLE}
+        </textPath>
+      </text>
     </svg>
   );
 }
